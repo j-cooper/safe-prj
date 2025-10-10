@@ -1,3 +1,189 @@
-123
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Independent Data Systems Consultant — Clean, Practical Solutions</title>
+  <meta name="description" content="Independent data systems consultant. I help small & mid-size teams and founders turn data chaos into practical, reliable systems: architecture, integrations, audits, mentoring." />
+  <meta name="author" content="Independent Data Consultant" />
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #0b1220;
+      --accent: #3b82f6;
+      --muted: #94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --radius: 12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent 40%),
+        radial-gradient(800px 400px at 10% 10%, rgba(59,130,246,0.06), transparent 10%),
+        var(--bg);
+      color: #e6eef8;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+      padding: 32px;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    header.site {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 28px; flex-wrap: wrap; gap: 12px;
+    }
+    .brand { display: flex; gap: 10px; align-items: center; color: inherit; text-decoration: none; }
+    .logo {
+      width: 50px; height: 50px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #7dd3fc);
+      display: flex; align-items: center; justify-content: center;
+      color: #01263b; font-weight: 700;
+    }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 12px; font-size: 14px; }
+    nav a:hover { color: var(--accent); }
+    .lang-switch { background: none; border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: var(--muted); padding: 6px 10px; cursor: pointer; font-size: 13px; }
+    .hero { background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent); padding: 26px; border-radius: var(--radius); box-shadow: 0 6px 20px rgba(0,0,0,0.5); }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    .lead { color: var(--muted); font-size: 15px; margin: 0; }
+    .btn {
+      background: var(--accent); color: #012034; padding: 10px 16px; border-radius: 10px;
+      border: 0; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex;
+      align-items: center; margin-top: 12px;
+    }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid rgba(59,130,246,0.3); margin-left: 8px; }
+    section { margin-top: 26px; }
+    .card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.05);
+      border-radius: var(--radius); padding: 18px; margin-bottom: 12px;
+    }
+    h2 { font-size: 20px; margin: 0 0 10px; }
+    ul { padding-left: 18px; margin: 8px 0; color: var(--muted); }
+    li { margin: 6px 0; }
+    footer { margin-top: 30px; font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site">
+      <a href="#" class="brand">
+        <div class="logo">DC</div>
+        <div>
+          <div style="font-weight:700">DataCraft</div>
+          <div style="font-size:13px;color:var(--muted)">Independent Data Consulting</div>
+        </div>
+      </a>
+      <div>
+        <button class="lang-switch" id="langBtn">🇬🇧 EN</button>
+      </div>
+    </header>
 
-New site
+    <main id="content">
+      <!-- Dynamic content will load here -->
+    </main>
+
+    <footer>© Independent Data Consultant — Practical data systems • No corporate waste</footer>
+  </div>
+
+  <script>
+    const content = {
+      en: `
+        <section class="hero">
+          <h1>Turn data chaos into systems that actually work.</h1>
+          <p class="lead">I help founders, small & mid-size teams build practical data solutions — integrations, pipelines, audits and process fixes — without corporate waste.</p>
+          <a class="btn" href="mailto:hello@yourdomain.example?subject=Consultation">Get a short consult</a>
+          <a class="btn secondary" href="#about">Learn more</a>
+        </section>
+        <section>
+          <h2>The problem</h2>
+          <div class="card">
+            Large projects collapse under their own weight — too many tools, too little understanding. I don't work with corporations that hire teams to burn budgets and ship disposable solutions.
+          </div>
+        </section>
+        <section>
+          <h2>Services</h2>
+          <div class="card"><b>Consulting & Architecture</b> — Data architecture, integrations, minimal viable infrastructure.</div>
+          <div class="card"><b>Audits & Refactoring</b> — Quick diagnosis, simplified fixes, measurable impact.</div>
+          <div class="card"><b>Mentorship</b> — Help teams build things that last.</div>
+        </section>
+        <section>
+          <h2>For whom</h2>
+          <ul>
+            <li>Small and mid-size businesses needing real efficiency.</li>
+            <li>Founders who want to build fast, but wisely.</li>
+            <li>Independent creators building their own data systems.</li>
+          </ul>
+        </section>
+        <section id="about">
+          <h2>About</h2>
+          <div class="card">
+            20+ years in IT — from DevOps to Data Architecture. I help people and companies clean up systems, find clarity, and build useful things. No noise, no corporate theater, only engineering and sense.
+          </div>
+        </section>
+        <section>
+          <h2>Contact</h2>
+          <div class="card">
+            Email: <a href="mailto:hello@yourdomain.example" style="color:var(--accent)">hello@yourdomain.example</a><br>
+            Telegram: <a href="https://t.me/your_handle" target="_blank" style="color:var(--accent)">@your_handle</a>
+          </div>
+        </section>
+      `,
+      ru: `
+        <section class="hero">
+          <h1>Навожу порядок в данных и системах, чтобы всё работало по уму.</h1>
+          <p class="lead">Помогаю компаниям и людям создавать и исправлять решения с данными — интеграции, пайплайны, аудит и процессы — без корпоративного мусора.</p>
+          <a class="btn" href="mailto:hello@yourdomain.example?subject=Консультация">Короткая консультация</a>
+          <a class="btn secondary" href="#about">Подробнее</a>
+        </section>
+        <section>
+          <h2>Проблема</h2>
+          <div class="card">
+            Большие проекты рушатся под собственным весом — слишком много инструментов, мало понимания. Я не работаю с корпорациями, которые нанимают команды, чтобы потратить бюджет и сделать одноразовое решение.
+          </div>
+        </section>
+        <section>
+          <h2>Услуги</h2>
+          <div class="card"><b>Консалтинг и архитектура</b> — Архитектура данных, интеграции, минимальная инфраструктура.</div>
+          <div class="card"><b>Аудит и рефакторинг</b> — Диагностика, упрощение, быстрые улучшения с результатом.</div>
+          <div class="card"><b>Наставничество</b> — Помогаю командам строить решения, которые работают.</div>
+        </section>
+        <section>
+          <h2>Кому это нужно</h2>
+          <ul>
+            <li>Малый и средний бизнес, которому нужно реальное качество и эффективность.</li>
+            <li>Фаундеры стартапов, которые хотят строить быстро и осознанно.</li>
+            <li>Люди с идеями, которым нужно запустить проект или разобраться с системами.</li>
+          </ul>
+        </section>
+        <section id="about">
+          <h2>Обо мне</h2>
+          <div class="card">
+            20+ лет в ИТ — от DevOps до архитектуры данных. Помогаю людям и компаниям навести порядок, убрать лишнее и построить решения, которые действительно работают. Без пафоса, без маркетинга — только инженерия и здравый смысл.
+          </div>
+        </section>
+        <section>
+          <h2>Контакты</h2>
+          <div class="card">
+            Email: <a href="mailto:hello@yourdomain.example" style="color:var(--accent)">hello@yourdomain.example</a><br>
+            Telegram: <a href="https://t.me/your_handle" target="_blank" style="color:var(--accent)">@your_handle</a>
+          </div>
+        </section>
+      `
+    };
+
+    let currentLang = 'en';
+    const contentDiv = document.getElementById('content');
+    const langBtn = document.getElementById('langBtn');
+
+    function renderContent() {
+      contentDiv.innerHTML = content[currentLang];
+      langBtn.textContent = currentLang === 'en' ? '🇷🇺 RU' : '🇬🇧 EN';
+    }
+
+    langBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'ru' : 'en';
+      renderContent();
+    });
+
+    renderContent();
+  </script>
+</body>
+</html>
